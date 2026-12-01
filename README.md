@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Edwin Nkengafac</h1>
 - 🔭 I’m currently working on **I’m currently working on Business Intelligence, Machine Learning, Data Analytics, and enterprise reporting solutions.**
 
-- 👯 I’m looking to collaborate on **involving Machine learnung, Business Intelligence, Data Analytics, and AI.**
+- 👯 I’m looking to collaborate on **involving Machine learning, Business Intelligence, Data Analytics, and AI.**
 
 - 👨‍💻 All of my projects are available at [github and you can request more from me](github and you can request more from me)
 
