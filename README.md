@@ -1,5 +1,14 @@
-# 💫 About Me:
-## Hi there 👋<br>### Hi, I'm Edwin Nkengafac 👋<br>- 🔭 I’m currently working on Business Intelligence, Machine Learning,  Data Analytics, and enterprise reporting solutions.<br>- 🌱 I’m continuously learning AI-driven analytics, Tableau, cloud data engineering, and advanced data solutions.<br>- 👯 I’m looking to collaborate on projects involving Business Intelligence, Data Analytics, and AI.<br>- 💬 Ask me about Power BI, SQL, Python, Machine learning/AI, Tableau, Snowflake, Databricks, SAP, and Descartes.<br>- 📊 My interests include data visualization, dashboard development, data modeling, ETL, and logistics analytics.<br>- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/edwin-nkengafac-27137a2b3/)<br>- ⚡ Fun fact: I enjoy turning complex data into meaningful business insights.<br>
+Hi there 👋
+I'm Edwin Nkengafac
+Data Analyst and Business Intelligence professional with expertise in SQL, Power BI, Python, Snowflake, Databricks, and enterprise reporting. Passionate about leveraging data science, machine learning, and AI-driven analytics to solve business problems and deliver actionable insights.
+
+🔭 Currently working on Business Intelligence, Data Analytics, Machine Learning, and enterprise reporting solutions.
+🌱 Continuously learning Data Science, AI, cloud data engineering, and advanced analytics techniques.
+👯 Looking to collaborate on Data Science, Machine Learning, Business Intelligence, and Analytics projects.
+💬 Ask me about Power BI, SQL, Python, Machine Learning, Tableau, Snowflake, Databricks, SAP, and Logistics Analytics.
+📊 Interested in predictive analytics, data visualization, statistical modeling, ETL development, and business intelligence solutions.
+🚀 Building projects that transform raw data into meaningful business decisions.
+📫 Connect with me on LinkedIn: www.linkedin.com/in/edwin-nkengafac-27137a2b3
 
 
 # 💻 Tech Stack:
